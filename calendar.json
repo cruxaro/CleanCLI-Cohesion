@@ -1,0 +1,3993 @@
+{
+  "seed": "development-timelines",
+  "total": 700,
+  "projects": [
+    {
+      "name": "expense-tracker",
+      "start": "2025-11-13",
+      "end": "2026-01-28",
+      "days": [
+        {
+          "date": "2025-11-13",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for transaction form validation"
+            },
+            {
+              "message": "Extend transaction form validation"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-15",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-16",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-17",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for transaction form validation"
+            },
+            {
+              "message": "Handle edge cases in transaction form validation"
+            },
+            {
+              "message": "Clarify error messages for transaction form validation"
+            },
+            {
+              "message": "Extend transaction form validation"
+            },
+            {
+              "message": "Refactor transaction form validation"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-18",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for recurring expense scheduling"
+            },
+            {
+              "message": "Extend recurring expense scheduling"
+            },
+            {
+              "message": "Refactor recurring expense scheduling"
+            },
+            {
+              "message": "Add coverage for recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-19",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Extend recurring expense scheduling"
+            },
+            {
+              "message": "Refactor recurring expense scheduling"
+            },
+            {
+              "message": "Add coverage for recurring expense scheduling"
+            },
+            {
+              "message": "Handle edge cases in recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-20",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor recurring expense scheduling"
+            },
+            {
+              "message": "Add coverage for recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-21",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for recurring expense scheduling"
+            },
+            {
+              "message": "Handle edge cases in recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-22",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-23",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor CSV import date parsing"
+            },
+            {
+              "message": "Add coverage for CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-24",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor CSV import date parsing"
+            },
+            {
+              "message": "Add coverage for CSV import date parsing"
+            },
+            {
+              "message": "Handle edge cases in CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-25",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-26",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor CSV import date parsing"
+            },
+            {
+              "message": "Add coverage for CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-27",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-28",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-29",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-11-30",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-01",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Extend duplicate transaction detection"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-02",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-03",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-04",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Extend monthly budget rollover"
+            },
+            {
+              "message": "Refactor monthly budget rollover"
+            },
+            {
+              "message": "Add coverage for monthly budget rollover"
+            },
+            {
+              "message": "Handle edge cases in monthly budget rollover"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-05",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Handle edge cases in monthly budget rollover"
+            },
+            {
+              "message": "Clarify error messages for monthly budget rollover"
+            },
+            {
+              "message": "Extend monthly budget rollover"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-06",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-07",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Refactor monthly budget rollover"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-08",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-09",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-10",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in category totals"
+            },
+            {
+              "message": "Clarify error messages for category totals"
+            },
+            {
+              "message": "Extend category totals"
+            },
+            {
+              "message": "Refactor category totals"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-11",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-12",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Refactor category totals"
+            },
+            {
+              "message": "Add coverage for category totals"
+            },
+            {
+              "message": "Handle edge cases in category totals"
+            },
+            {
+              "message": "Clarify error messages for category totals"
+            },
+            {
+              "message": "Extend category totals"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-13",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-15",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Handle edge cases in refund handling"
+            },
+            {
+              "message": "Clarify error messages for refund handling"
+            },
+            {
+              "message": "Extend refund handling"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-16",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Handle edge cases in refund handling"
+            },
+            {
+              "message": "Clarify error messages for refund handling"
+            },
+            {
+              "message": "Extend refund handling"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-17",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Clarify error messages for refund handling"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-18",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-19",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-20",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-22",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-23",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor receipt attachment limits"
+            },
+            {
+              "message": "Add coverage for receipt attachment limits"
+            },
+            {
+              "message": "Handle edge cases in receipt attachment limits"
+            },
+            {
+              "message": "Clarify error messages for receipt attachment limits"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-24",
+          "count": 16,
+          "commits": [
+            {
+              "message": "Fix a regression in receipt attachment limits"
+            },
+            {
+              "message": "Add regression tests for receipt attachment limits"
+            },
+            {
+              "message": "Verify release behavior for receipt attachment limits"
+            },
+            {
+              "message": "Trace failures in receipt attachment limits"
+            },
+            {
+              "message": "Fix a regression in monthly report filters"
+            },
+            {
+              "message": "Add regression tests for monthly report filters"
+            },
+            {
+              "message": "Verify release behavior for monthly report filters"
+            },
+            {
+              "message": "Trace failures in monthly report filters"
+            },
+            {
+              "message": "Fix a regression in split transactions"
+            },
+            {
+              "message": "Add regression tests for split transactions"
+            },
+            {
+              "message": "Verify release behavior for split transactions"
+            },
+            {
+              "message": "Trace failures in split transactions"
+            },
+            {
+              "message": "Fix a regression in uncategorized expense rules"
+            },
+            {
+              "message": "Add regression tests for uncategorized expense rules"
+            },
+            {
+              "message": "Verify release behavior for uncategorized expense rules"
+            },
+            {
+              "message": "Trace failures in uncategorized expense rules"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-25",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-26",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-27",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2025-12-28",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for monthly report filters"
+            },
+            {
+              "message": "Handle edge cases in monthly report filters"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-29",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in monthly report filters"
+            },
+            {
+              "message": "Clarify error messages for monthly report filters"
+            },
+            {
+              "message": "Extend monthly report filters"
+            },
+            {
+              "message": "Refactor monthly report filters"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-30",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Extend monthly report filters"
+            },
+            {
+              "message": "Refactor monthly report filters"
+            },
+            {
+              "message": "Add coverage for monthly report filters"
+            },
+            {
+              "message": "Handle edge cases in monthly report filters"
+            },
+            {
+              "message": "Clarify error messages for monthly report filters"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "count": 10,
+          "commits": [
+            {
+              "message": "Add regression tests for monthly report filters"
+            },
+            {
+              "message": "Verify release behavior for monthly report filters"
+            },
+            {
+              "message": "Trace failures in monthly report filters"
+            },
+            {
+              "message": "Fix a regression in monthly report filters"
+            },
+            {
+              "message": "Add regression tests for split transactions"
+            },
+            {
+              "message": "Verify release behavior for split transactions"
+            },
+            {
+              "message": "Trace failures in split transactions"
+            },
+            {
+              "message": "Fix a regression in split transactions"
+            },
+            {
+              "message": "Add regression tests for uncategorized expense rules"
+            },
+            {
+              "message": "Verify release behavior for uncategorized expense rules"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-01",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for monthly report filters"
+            },
+            {
+              "message": "Handle edge cases in monthly report filters"
+            },
+            {
+              "message": "Clarify error messages for monthly report filters"
+            },
+            {
+              "message": "Extend monthly report filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-02",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in split transactions"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-03",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-04",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-05",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-06",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-07",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Extend uncategorized expense rules"
+            },
+            {
+              "message": "Refactor uncategorized expense rules"
+            },
+            {
+              "message": "Add coverage for uncategorized expense rules"
+            },
+            {
+              "message": "Handle edge cases in uncategorized expense rules"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-08",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-09",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-10",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-11",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-12",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in transaction form validation"
+            },
+            {
+              "message": "Clarify error messages for transaction form validation"
+            },
+            {
+              "message": "Extend transaction form validation"
+            },
+            {
+              "message": "Refactor transaction form validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-13",
+          "count": 15,
+          "commits": [
+            {
+              "message": "Verify release behavior for transaction form validation"
+            },
+            {
+              "message": "Trace failures in transaction form validation"
+            },
+            {
+              "message": "Fix a regression in transaction form validation"
+            },
+            {
+              "message": "Add regression tests for transaction form validation"
+            },
+            {
+              "message": "Verify release behavior for recurring expense scheduling"
+            },
+            {
+              "message": "Trace failures in recurring expense scheduling"
+            },
+            {
+              "message": "Fix a regression in recurring expense scheduling"
+            },
+            {
+              "message": "Add regression tests for recurring expense scheduling"
+            },
+            {
+              "message": "Verify release behavior for CSV import date parsing"
+            },
+            {
+              "message": "Trace failures in CSV import date parsing"
+            },
+            {
+              "message": "Fix a regression in CSV import date parsing"
+            },
+            {
+              "message": "Add regression tests for CSV import date parsing"
+            },
+            {
+              "message": "Verify release behavior for duplicate transaction detection"
+            },
+            {
+              "message": "Trace failures in duplicate transaction detection"
+            },
+            {
+              "message": "Fix a regression in duplicate transaction detection"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-14",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in transaction form validation"
+            },
+            {
+              "message": "Clarify error messages for transaction form validation"
+            },
+            {
+              "message": "Extend transaction form validation"
+            },
+            {
+              "message": "Refactor transaction form validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Handle edge cases in transaction form validation"
+            },
+            {
+              "message": "Clarify error messages for transaction form validation"
+            },
+            {
+              "message": "Extend transaction form validation"
+            },
+            {
+              "message": "Refactor transaction form validation"
+            },
+            {
+              "message": "Add coverage for transaction form validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-16",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-17",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-18",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-19",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor recurring expense scheduling"
+            },
+            {
+              "message": "Add coverage for recurring expense scheduling"
+            },
+            {
+              "message": "Handle edge cases in recurring expense scheduling"
+            },
+            {
+              "message": "Clarify error messages for recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-20",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Clarify error messages for recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-21",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in recurring expense scheduling"
+            },
+            {
+              "message": "Clarify error messages for recurring expense scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in CSV import date parsing"
+            },
+            {
+              "message": "Clarify error messages for CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-23",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for CSV import date parsing"
+            },
+            {
+              "message": "Handle edge cases in CSV import date parsing"
+            },
+            {
+              "message": "Clarify error messages for CSV import date parsing"
+            },
+            {
+              "message": "Extend CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-24",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-01-25",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Extend CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor CSV import date parsing"
+            },
+            {
+              "message": "Add coverage for CSV import date parsing"
+            },
+            {
+              "message": "Handle edge cases in CSV import date parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-27",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for duplicate transaction detection"
+            },
+            {
+              "message": "Handle edge cases in duplicate transaction detection"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-28",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for duplicate transaction detection"
+            },
+            {
+              "message": "Extend duplicate transaction detection"
+            },
+            {
+              "message": "Refactor duplicate transaction detection"
+            },
+            {
+              "message": "Add coverage for duplicate transaction detection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "smart-bib-monitoring",
+      "start": "2026-02-07",
+      "end": "2026-03-16",
+      "days": [
+        {
+          "date": "2026-02-07",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for bib reader reconnect logic"
+            },
+            {
+              "message": "Extend bib reader reconnect logic"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-08",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Extend bib reader reconnect logic"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-09",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor bib reader reconnect logic"
+            },
+            {
+              "message": "Add coverage for bib reader reconnect logic"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-10",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor bib reader reconnect logic"
+            },
+            {
+              "message": "Add coverage for bib reader reconnect logic"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-11",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-12",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor duplicate checkpoint reads"
+            },
+            {
+              "message": "Add coverage for duplicate checkpoint reads"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-13",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for duplicate checkpoint reads"
+            },
+            {
+              "message": "Extend duplicate checkpoint reads"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-15",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-16",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend duplicate checkpoint reads"
+            },
+            {
+              "message": "Refactor duplicate checkpoint reads"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-17",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-18",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for out-of-order timing events"
+            },
+            {
+              "message": "Handle edge cases in out-of-order timing events"
+            },
+            {
+              "message": "Clarify error messages for out-of-order timing events"
+            },
+            {
+              "message": "Extend out-of-order timing events"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for out-of-order timing events"
+            },
+            {
+              "message": "Extend out-of-order timing events"
+            },
+            {
+              "message": "Refactor out-of-order timing events"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-20",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor out-of-order timing events"
+            },
+            {
+              "message": "Add coverage for out-of-order timing events"
+            },
+            {
+              "message": "Handle edge cases in out-of-order timing events"
+            },
+            {
+              "message": "Clarify error messages for out-of-order timing events"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-22",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-23",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for bib assignment validation"
+            },
+            {
+              "message": "Extend bib assignment validation"
+            },
+            {
+              "message": "Refactor bib assignment validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-24",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend bib assignment validation"
+            },
+            {
+              "message": "Refactor bib assignment validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-25",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-26",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-02-27",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for checkpoint timestamp normalization"
+            },
+            {
+              "message": "Extend checkpoint timestamp normalization"
+            },
+            {
+              "message": "Refactor checkpoint timestamp normalization"
+            },
+            {
+              "message": "Add coverage for checkpoint timestamp normalization"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-28",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-01",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-02",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-03",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-04",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in missing split detection"
+            },
+            {
+              "message": "Clarify error messages for missing split detection"
+            },
+            {
+              "message": "Extend missing split detection"
+            },
+            {
+              "message": "Refactor missing split detection"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-06",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor missing split detection"
+            },
+            {
+              "message": "Add coverage for missing split detection"
+            },
+            {
+              "message": "Handle edge cases in missing split detection"
+            },
+            {
+              "message": "Clarify error messages for missing split detection"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-07",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-08",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-09",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-10",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for reader heartbeat tracking"
+            },
+            {
+              "message": "Handle edge cases in reader heartbeat tracking"
+            },
+            {
+              "message": "Clarify error messages for reader heartbeat tracking"
+            },
+            {
+              "message": "Extend reader heartbeat tracking"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-11",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for reader heartbeat tracking"
+            },
+            {
+              "message": "Handle edge cases in reader heartbeat tracking"
+            },
+            {
+              "message": "Clarify error messages for reader heartbeat tracking"
+            },
+            {
+              "message": "Extend reader heartbeat tracking"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Handle edge cases in reader heartbeat tracking"
+            },
+            {
+              "message": "Clarify error messages for reader heartbeat tracking"
+            },
+            {
+              "message": "Extend reader heartbeat tracking"
+            },
+            {
+              "message": "Refactor reader heartbeat tracking"
+            },
+            {
+              "message": "Add coverage for reader heartbeat tracking"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-13",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend reader heartbeat tracking"
+            },
+            {
+              "message": "Refactor reader heartbeat tracking"
+            },
+            {
+              "message": "Add coverage for reader heartbeat tracking"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-15",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Refactor offline scan buffering"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-16",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in offline scan buffering"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gpt-lab",
+      "start": "2026-03-20",
+      "end": "2026-06-25",
+      "days": [
+        {
+          "date": "2026-03-20",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for prompt template interpolation"
+            },
+            {
+              "message": "Handle edge cases in prompt template interpolation"
+            },
+            {
+              "message": "Clarify error messages for prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-22",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-23",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for prompt template interpolation"
+            },
+            {
+              "message": "Handle edge cases in prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-24",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for prompt template interpolation"
+            },
+            {
+              "message": "Handle edge cases in prompt template interpolation"
+            },
+            {
+              "message": "Clarify error messages for prompt template interpolation"
+            },
+            {
+              "message": "Extend prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-25",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Clarify error messages for stream interruption recovery"
+            },
+            {
+              "message": "Extend stream interruption recovery"
+            },
+            {
+              "message": "Refactor stream interruption recovery"
+            },
+            {
+              "message": "Add coverage for stream interruption recovery"
+            },
+            {
+              "message": "Handle edge cases in stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor stream interruption recovery"
+            },
+            {
+              "message": "Add coverage for stream interruption recovery"
+            },
+            {
+              "message": "Handle edge cases in stream interruption recovery"
+            },
+            {
+              "message": "Clarify error messages for stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-27",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for stream interruption recovery"
+            },
+            {
+              "message": "Extend stream interruption recovery"
+            },
+            {
+              "message": "Refactor stream interruption recovery"
+            },
+            {
+              "message": "Add coverage for stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-28",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in stream interruption recovery"
+            },
+            {
+              "message": "Clarify error messages for stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-29",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-30",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-03-31",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-01",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-02",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for model response comparisons"
+            },
+            {
+              "message": "Extend model response comparisons"
+            },
+            {
+              "message": "Refactor model response comparisons"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-03",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor model response comparisons"
+            },
+            {
+              "message": "Add coverage for model response comparisons"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-04",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-05",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-06",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-07",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for token budget enforcement"
+            },
+            {
+              "message": "Handle edge cases in token budget enforcement"
+            },
+            {
+              "message": "Clarify error messages for token budget enforcement"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-08",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for token budget enforcement"
+            },
+            {
+              "message": "Handle edge cases in token budget enforcement"
+            },
+            {
+              "message": "Clarify error messages for token budget enforcement"
+            },
+            {
+              "message": "Extend token budget enforcement"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for evaluation fixture loading"
+            },
+            {
+              "message": "Handle edge cases in evaluation fixture loading"
+            },
+            {
+              "message": "Clarify error messages for evaluation fixture loading"
+            },
+            {
+              "message": "Extend evaluation fixture loading"
+            },
+            {
+              "message": "Refactor evaluation fixture loading"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-10",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-11",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-12",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-13",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-15",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for conversation context trimming"
+            },
+            {
+              "message": "Handle edge cases in conversation context trimming"
+            },
+            {
+              "message": "Clarify error messages for conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend conversation context trimming"
+            },
+            {
+              "message": "Refactor conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-17",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for conversation context trimming"
+            },
+            {
+              "message": "Extend conversation context trimming"
+            },
+            {
+              "message": "Refactor conversation context trimming"
+            },
+            {
+              "message": "Add coverage for conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-18",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-19",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-20",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for structured response parsing"
+            },
+            {
+              "message": "Extend structured response parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-22",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-23",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for structured response parsing"
+            },
+            {
+              "message": "Handle edge cases in structured response parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-24",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in tool call validation"
+            },
+            {
+              "message": "Clarify error messages for tool call validation"
+            },
+            {
+              "message": "Extend tool call validation"
+            },
+            {
+              "message": "Refactor tool call validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-25",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-26",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-27",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for tool call validation"
+            },
+            {
+              "message": "Handle edge cases in tool call validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-28",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-29",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-04-30",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Clarify error messages for retry backoff"
+            },
+            {
+              "message": "Extend retry backoff"
+            },
+            {
+              "message": "Refactor retry backoff"
+            },
+            {
+              "message": "Add coverage for retry backoff"
+            },
+            {
+              "message": "Handle edge cases in retry backoff"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-01",
+          "count": 15,
+          "commits": [
+            {
+              "message": "Fix a regression in retry backoff"
+            },
+            {
+              "message": "Add regression tests for retry backoff"
+            },
+            {
+              "message": "Verify release behavior for retry backoff"
+            },
+            {
+              "message": "Trace failures in retry backoff"
+            },
+            {
+              "message": "Fix a regression in prompt version selection"
+            },
+            {
+              "message": "Add regression tests for prompt version selection"
+            },
+            {
+              "message": "Verify release behavior for prompt version selection"
+            },
+            {
+              "message": "Trace failures in prompt version selection"
+            },
+            {
+              "message": "Fix a regression in evaluation result summaries"
+            },
+            {
+              "message": "Add regression tests for evaluation result summaries"
+            },
+            {
+              "message": "Verify release behavior for evaluation result summaries"
+            },
+            {
+              "message": "Trace failures in evaluation result summaries"
+            },
+            {
+              "message": "Fix a regression in request timeout handling"
+            },
+            {
+              "message": "Add regression tests for request timeout handling"
+            },
+            {
+              "message": "Verify release behavior for request timeout handling"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-02",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-03",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-04",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for prompt version selection"
+            },
+            {
+              "message": "Extend prompt version selection"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-05",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in prompt version selection"
+            },
+            {
+              "message": "Clarify error messages for prompt version selection"
+            },
+            {
+              "message": "Extend prompt version selection"
+            },
+            {
+              "message": "Refactor prompt version selection"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-06",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor prompt version selection"
+            },
+            {
+              "message": "Add coverage for prompt version selection"
+            },
+            {
+              "message": "Handle edge cases in prompt version selection"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-07",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for prompt version selection"
+            },
+            {
+              "message": "Handle edge cases in prompt version selection"
+            },
+            {
+              "message": "Clarify error messages for prompt version selection"
+            },
+            {
+              "message": "Extend prompt version selection"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-08",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for prompt version selection"
+            },
+            {
+              "message": "Extend prompt version selection"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-09",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for evaluation result summaries"
+            },
+            {
+              "message": "Extend evaluation result summaries"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-10",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-11",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in evaluation result summaries"
+            },
+            {
+              "message": "Clarify error messages for evaluation result summaries"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-12",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-13",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for evaluation result summaries"
+            },
+            {
+              "message": "Extend evaluation result summaries"
+            },
+            {
+              "message": "Refactor evaluation result summaries"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-15",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for request timeout handling"
+            },
+            {
+              "message": "Extend request timeout handling"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-16",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-17",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-18",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend request timeout handling"
+            },
+            {
+              "message": "Refactor request timeout handling"
+            },
+            {
+              "message": "Add coverage for request timeout handling"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-19",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor prompt template interpolation"
+            },
+            {
+              "message": "Add coverage for prompt template interpolation"
+            },
+            {
+              "message": "Handle edge cases in prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-20",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for prompt template interpolation"
+            },
+            {
+              "message": "Handle edge cases in prompt template interpolation"
+            },
+            {
+              "message": "Clarify error messages for prompt template interpolation"
+            },
+            {
+              "message": "Extend prompt template interpolation"
+            },
+            {
+              "message": "Refactor prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-21",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Fix a regression in prompt template interpolation"
+            },
+            {
+              "message": "Add regression tests for prompt template interpolation"
+            },
+            {
+              "message": "Verify release behavior for prompt template interpolation"
+            },
+            {
+              "message": "Trace failures in prompt template interpolation"
+            },
+            {
+              "message": "Fix a regression in stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-22",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor prompt template interpolation"
+            },
+            {
+              "message": "Add coverage for prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-23",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Extend prompt template interpolation"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-24",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Add coverage for stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-25",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-05-26",
+          "count": 13,
+          "commits": [
+            {
+              "message": "Add regression tests for stream interruption recovery"
+            },
+            {
+              "message": "Verify release behavior for stream interruption recovery"
+            },
+            {
+              "message": "Trace failures in stream interruption recovery"
+            },
+            {
+              "message": "Fix a regression in stream interruption recovery"
+            },
+            {
+              "message": "Add regression tests for model response comparisons"
+            },
+            {
+              "message": "Verify release behavior for model response comparisons"
+            },
+            {
+              "message": "Trace failures in model response comparisons"
+            },
+            {
+              "message": "Fix a regression in model response comparisons"
+            },
+            {
+              "message": "Add regression tests for token budget enforcement"
+            },
+            {
+              "message": "Verify release behavior for token budget enforcement"
+            },
+            {
+              "message": "Trace failures in token budget enforcement"
+            },
+            {
+              "message": "Fix a regression in token budget enforcement"
+            },
+            {
+              "message": "Add regression tests for evaluation fixture loading"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-27",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Add coverage for stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-28",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Handle edge cases in stream interruption recovery"
+            },
+            {
+              "message": "Clarify error messages for stream interruption recovery"
+            },
+            {
+              "message": "Extend stream interruption recovery"
+            },
+            {
+              "message": "Refactor stream interruption recovery"
+            },
+            {
+              "message": "Add coverage for stream interruption recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-29",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in model response comparisons"
+            },
+            {
+              "message": "Clarify error messages for model response comparisons"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-30",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for model response comparisons"
+            },
+            {
+              "message": "Extend model response comparisons"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-31",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-01",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-02",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Handle edge cases in model response comparisons"
+            },
+            {
+              "message": "Clarify error messages for model response comparisons"
+            },
+            {
+              "message": "Extend model response comparisons"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-03",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Handle edge cases in token budget enforcement"
+            },
+            {
+              "message": "Clarify error messages for token budget enforcement"
+            },
+            {
+              "message": "Extend token budget enforcement"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-04",
+          "count": 11,
+          "commits": [
+            {
+              "message": "Trace failures in token budget enforcement"
+            },
+            {
+              "message": "Fix a regression in token budget enforcement"
+            },
+            {
+              "message": "Add regression tests for token budget enforcement"
+            },
+            {
+              "message": "Verify release behavior for token budget enforcement"
+            },
+            {
+              "message": "Trace failures in evaluation fixture loading"
+            },
+            {
+              "message": "Fix a regression in evaluation fixture loading"
+            },
+            {
+              "message": "Add regression tests for evaluation fixture loading"
+            },
+            {
+              "message": "Verify release behavior for evaluation fixture loading"
+            },
+            {
+              "message": "Trace failures in conversation context trimming"
+            },
+            {
+              "message": "Fix a regression in conversation context trimming"
+            },
+            {
+              "message": "Add regression tests for conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-05",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in token budget enforcement"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-06",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor token budget enforcement"
+            },
+            {
+              "message": "Add coverage for token budget enforcement"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-07",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-08",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in evaluation fixture loading"
+            },
+            {
+              "message": "Clarify error messages for evaluation fixture loading"
+            },
+            {
+              "message": "Extend evaluation fixture loading"
+            },
+            {
+              "message": "Refactor evaluation fixture loading"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-09",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Extend evaluation fixture loading"
+            },
+            {
+              "message": "Refactor evaluation fixture loading"
+            },
+            {
+              "message": "Add coverage for evaluation fixture loading"
+            },
+            {
+              "message": "Handle edge cases in evaluation fixture loading"
+            },
+            {
+              "message": "Clarify error messages for evaluation fixture loading"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-10",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-11",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend evaluation fixture loading"
+            },
+            {
+              "message": "Refactor evaluation fixture loading"
+            },
+            {
+              "message": "Add coverage for evaluation fixture loading"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-12",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for evaluation fixture loading"
+            },
+            {
+              "message": "Handle edge cases in evaluation fixture loading"
+            },
+            {
+              "message": "Clarify error messages for evaluation fixture loading"
+            },
+            {
+              "message": "Extend evaluation fixture loading"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-13",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-14",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-15",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for conversation context trimming"
+            },
+            {
+              "message": "Extend conversation context trimming"
+            },
+            {
+              "message": "Refactor conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-16",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for conversation context trimming"
+            },
+            {
+              "message": "Handle edge cases in conversation context trimming"
+            },
+            {
+              "message": "Clarify error messages for conversation context trimming"
+            },
+            {
+              "message": "Extend conversation context trimming"
+            },
+            {
+              "message": "Refactor conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-17",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for conversation context trimming"
+            },
+            {
+              "message": "Extend conversation context trimming"
+            },
+            {
+              "message": "Refactor conversation context trimming"
+            },
+            {
+              "message": "Add coverage for conversation context trimming"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-18",
+          "count": 11,
+          "commits": [
+            {
+              "message": "Fix a regression in structured response parsing"
+            },
+            {
+              "message": "Add regression tests for structured response parsing"
+            },
+            {
+              "message": "Verify release behavior for structured response parsing"
+            },
+            {
+              "message": "Trace failures in structured response parsing"
+            },
+            {
+              "message": "Fix a regression in tool call validation"
+            },
+            {
+              "message": "Add regression tests for tool call validation"
+            },
+            {
+              "message": "Verify release behavior for tool call validation"
+            },
+            {
+              "message": "Trace failures in tool call validation"
+            },
+            {
+              "message": "Fix a regression in retry backoff"
+            },
+            {
+              "message": "Add regression tests for retry backoff"
+            },
+            {
+              "message": "Verify release behavior for retry backoff"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-19",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in structured response parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-20",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-06-22",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in structured response parsing"
+            },
+            {
+              "message": "Clarify error messages for structured response parsing"
+            },
+            {
+              "message": "Extend structured response parsing"
+            },
+            {
+              "message": "Refactor structured response parsing"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-23",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for tool call validation"
+            },
+            {
+              "message": "Handle edge cases in tool call validation"
+            },
+            {
+              "message": "Clarify error messages for tool call validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-24",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Handle edge cases in tool call validation"
+            },
+            {
+              "message": "Clarify error messages for tool call validation"
+            },
+            {
+              "message": "Extend tool call validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-25",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Extend tool call validation"
+            },
+            {
+              "message": "Refactor tool call validation"
+            },
+            {
+              "message": "Add coverage for tool call validation"
+            },
+            {
+              "message": "Handle edge cases in tool call validation"
+            },
+            {
+              "message": "Clarify error messages for tool call validation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "studyspace",
+      "start": "2026-07-10",
+      "end": "2026-11-04",
+      "days": [
+        {
+          "date": "2026-07-10",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Extend study session scheduling"
+            },
+            {
+              "message": "Refactor study session scheduling"
+            },
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-11",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-07-12",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-07-13",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor study session scheduling"
+            },
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            },
+            {
+              "message": "Clarify error messages for study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-14",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor study session scheduling"
+            },
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            },
+            {
+              "message": "Clarify error messages for study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-15",
+          "count": 11,
+          "commits": [
+            {
+              "message": "Trace failures in flashcard review intervals"
+            },
+            {
+              "message": "Fix a regression in flashcard review intervals"
+            },
+            {
+              "message": "Add regression tests for flashcard review intervals"
+            },
+            {
+              "message": "Verify release behavior for flashcard review intervals"
+            },
+            {
+              "message": "Trace failures in deck import validation"
+            },
+            {
+              "message": "Fix a regression in deck import validation"
+            },
+            {
+              "message": "Add regression tests for deck import validation"
+            },
+            {
+              "message": "Verify release behavior for deck import validation"
+            },
+            {
+              "message": "Trace failures in session timer persistence"
+            },
+            {
+              "message": "Fix a regression in session timer persistence"
+            },
+            {
+              "message": "Add regression tests for session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-16",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend flashcard review intervals"
+            },
+            {
+              "message": "Refactor flashcard review intervals"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-17",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-07-18",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-07-19",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-07-20",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in deck import validation"
+            },
+            {
+              "message": "Clarify error messages for deck import validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-21",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for deck import validation"
+            },
+            {
+              "message": "Handle edge cases in deck import validation"
+            },
+            {
+              "message": "Clarify error messages for deck import validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-22",
+          "count": 12,
+          "commits": [
+            {
+              "message": "Trace failures in deck import validation"
+            },
+            {
+              "message": "Fix a regression in deck import validation"
+            },
+            {
+              "message": "Add regression tests for deck import validation"
+            },
+            {
+              "message": "Verify release behavior for deck import validation"
+            },
+            {
+              "message": "Trace failures in session timer persistence"
+            },
+            {
+              "message": "Fix a regression in session timer persistence"
+            },
+            {
+              "message": "Add regression tests for session timer persistence"
+            },
+            {
+              "message": "Verify release behavior for session timer persistence"
+            },
+            {
+              "message": "Trace failures in course progress calculations"
+            },
+            {
+              "message": "Fix a regression in course progress calculations"
+            },
+            {
+              "message": "Add regression tests for course progress calculations"
+            },
+            {
+              "message": "Verify release behavior for course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-23",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for deck import validation"
+            },
+            {
+              "message": "Handle edge cases in deck import validation"
+            },
+            {
+              "message": "Clarify error messages for deck import validation"
+            },
+            {
+              "message": "Extend deck import validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-24",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for deck import validation"
+            },
+            {
+              "message": "Handle edge cases in deck import validation"
+            },
+            {
+              "message": "Clarify error messages for deck import validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-25",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Refactor session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-26",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-07-27",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in session timer persistence"
+            },
+            {
+              "message": "Clarify error messages for session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-28",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Handle edge cases in session timer persistence"
+            },
+            {
+              "message": "Clarify error messages for session timer persistence"
+            },
+            {
+              "message": "Extend session timer persistence"
+            },
+            {
+              "message": "Refactor session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-29",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend session timer persistence"
+            },
+            {
+              "message": "Refactor session timer persistence"
+            },
+            {
+              "message": "Add coverage for session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-30",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-31",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend course progress calculations"
+            },
+            {
+              "message": "Refactor course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-01",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend course progress calculations"
+            },
+            {
+              "message": "Refactor course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-02",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Add coverage for course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-03",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-04",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-05",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend assignment deadline reminders"
+            },
+            {
+              "message": "Refactor assignment deadline reminders"
+            },
+            {
+              "message": "Add coverage for assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-06",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for assignment deadline reminders"
+            },
+            {
+              "message": "Extend assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-07",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-08",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-09",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-10",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-11",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Refactor review queue ordering"
+            },
+            {
+              "message": "Add coverage for review queue ordering"
+            },
+            {
+              "message": "Handle edge cases in review queue ordering"
+            },
+            {
+              "message": "Clarify error messages for review queue ordering"
+            },
+            {
+              "message": "Extend review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-12",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor review queue ordering"
+            },
+            {
+              "message": "Add coverage for review queue ordering"
+            },
+            {
+              "message": "Handle edge cases in review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-13",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for review queue ordering"
+            },
+            {
+              "message": "Extend review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-14",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for study streak calculations"
+            },
+            {
+              "message": "Extend study streak calculations"
+            },
+            {
+              "message": "Refactor study streak calculations"
+            },
+            {
+              "message": "Add coverage for study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-15",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Extend study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-16",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-17",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for study streak calculations"
+            },
+            {
+              "message": "Handle edge cases in study streak calculations"
+            },
+            {
+              "message": "Clarify error messages for study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-18",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor study streak calculations"
+            },
+            {
+              "message": "Add coverage for study streak calculations"
+            },
+            {
+              "message": "Handle edge cases in study streak calculations"
+            },
+            {
+              "message": "Clarify error messages for study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-19",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Handle edge cases in shared study room membership"
+            },
+            {
+              "message": "Clarify error messages for shared study room membership"
+            },
+            {
+              "message": "Extend shared study room membership"
+            },
+            {
+              "message": "Refactor shared study room membership"
+            },
+            {
+              "message": "Add coverage for shared study room membership"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-20",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend shared study room membership"
+            },
+            {
+              "message": "Refactor shared study room membership"
+            },
+            {
+              "message": "Add coverage for shared study room membership"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-22",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Refactor shared study room membership"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-23",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-24",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-25",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend note search filters"
+            },
+            {
+              "message": "Refactor note search filters"
+            },
+            {
+              "message": "Add coverage for note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-26",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend note search filters"
+            },
+            {
+              "message": "Refactor note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-27",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-28",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-29",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-08-30",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Clarify error messages for weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-31",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor weekly study goals"
+            },
+            {
+              "message": "Add coverage for weekly study goals"
+            },
+            {
+              "message": "Handle edge cases in weekly study goals"
+            },
+            {
+              "message": "Clarify error messages for weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-01",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor weekly study goals"
+            },
+            {
+              "message": "Add coverage for weekly study goals"
+            },
+            {
+              "message": "Handle edge cases in weekly study goals"
+            },
+            {
+              "message": "Clarify error messages for weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-02",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for weekly study goals"
+            },
+            {
+              "message": "Handle edge cases in weekly study goals"
+            },
+            {
+              "message": "Clarify error messages for weekly study goals"
+            },
+            {
+              "message": "Extend weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-03",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor completed task archiving"
+            },
+            {
+              "message": "Add coverage for completed task archiving"
+            },
+            {
+              "message": "Handle edge cases in completed task archiving"
+            },
+            {
+              "message": "Clarify error messages for completed task archiving"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-04",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-05",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-06",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Add coverage for completed task archiving"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-07",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for completed task archiving"
+            },
+            {
+              "message": "Handle edge cases in completed task archiving"
+            },
+            {
+              "message": "Clarify error messages for completed task archiving"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-08",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            },
+            {
+              "message": "Clarify error messages for study session scheduling"
+            },
+            {
+              "message": "Extend study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-09",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            },
+            {
+              "message": "Clarify error messages for study session scheduling"
+            },
+            {
+              "message": "Extend study session scheduling"
+            },
+            {
+              "message": "Refactor study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-10",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Extend study session scheduling"
+            },
+            {
+              "message": "Refactor study session scheduling"
+            },
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-11",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Refactor study session scheduling"
+            },
+            {
+              "message": "Add coverage for study session scheduling"
+            },
+            {
+              "message": "Handle edge cases in study session scheduling"
+            },
+            {
+              "message": "Clarify error messages for study session scheduling"
+            },
+            {
+              "message": "Extend study session scheduling"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-12",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-13",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-14",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for flashcard review intervals"
+            },
+            {
+              "message": "Handle edge cases in flashcard review intervals"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-15",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in flashcard review intervals"
+            },
+            {
+              "message": "Clarify error messages for flashcard review intervals"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-16",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Handle edge cases in flashcard review intervals"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-17",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-18",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for deck import validation"
+            },
+            {
+              "message": "Handle edge cases in deck import validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-19",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-20",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-21",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-22",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Handle edge cases in deck import validation"
+            },
+            {
+              "message": "Clarify error messages for deck import validation"
+            },
+            {
+              "message": "Extend deck import validation"
+            },
+            {
+              "message": "Refactor deck import validation"
+            },
+            {
+              "message": "Add coverage for deck import validation"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-23",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend session timer persistence"
+            },
+            {
+              "message": "Refactor session timer persistence"
+            },
+            {
+              "message": "Add coverage for session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-24",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend session timer persistence"
+            },
+            {
+              "message": "Refactor session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-25",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for session timer persistence"
+            },
+            {
+              "message": "Extend session timer persistence"
+            },
+            {
+              "message": "Refactor session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-26",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-09-27",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Extend session timer persistence"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-28",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for course progress calculations"
+            },
+            {
+              "message": "Extend course progress calculations"
+            },
+            {
+              "message": "Refactor course progress calculations"
+            },
+            {
+              "message": "Add coverage for course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-29",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for course progress calculations"
+            },
+            {
+              "message": "Handle edge cases in course progress calculations"
+            },
+            {
+              "message": "Clarify error messages for course progress calculations"
+            },
+            {
+              "message": "Extend course progress calculations"
+            },
+            {
+              "message": "Refactor course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-30",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Extend course progress calculations"
+            },
+            {
+              "message": "Refactor course progress calculations"
+            },
+            {
+              "message": "Add coverage for course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-01",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Extend course progress calculations"
+            },
+            {
+              "message": "Refactor course progress calculations"
+            },
+            {
+              "message": "Add coverage for course progress calculations"
+            },
+            {
+              "message": "Handle edge cases in course progress calculations"
+            },
+            {
+              "message": "Clarify error messages for course progress calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-02",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-03",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Handle edge cases in assignment deadline reminders"
+            },
+            {
+              "message": "Clarify error messages for assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-04",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor assignment deadline reminders"
+            },
+            {
+              "message": "Add coverage for assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-05",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for assignment deadline reminders"
+            },
+            {
+              "message": "Handle edge cases in assignment deadline reminders"
+            },
+            {
+              "message": "Clarify error messages for assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-06",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for assignment deadline reminders"
+            },
+            {
+              "message": "Handle edge cases in assignment deadline reminders"
+            },
+            {
+              "message": "Clarify error messages for assignment deadline reminders"
+            },
+            {
+              "message": "Extend assignment deadline reminders"
+            },
+            {
+              "message": "Refactor assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-07",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor assignment deadline reminders"
+            },
+            {
+              "message": "Add coverage for assignment deadline reminders"
+            },
+            {
+              "message": "Handle edge cases in assignment deadline reminders"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-08",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for review queue ordering"
+            },
+            {
+              "message": "Extend review queue ordering"
+            },
+            {
+              "message": "Refactor review queue ordering"
+            },
+            {
+              "message": "Add coverage for review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-09",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for review queue ordering"
+            },
+            {
+              "message": "Handle edge cases in review queue ordering"
+            },
+            {
+              "message": "Clarify error messages for review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Clarify error messages for review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-11",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-12",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor review queue ordering"
+            },
+            {
+              "message": "Add coverage for review queue ordering"
+            },
+            {
+              "message": "Handle edge cases in review queue ordering"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-13",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for study streak calculations"
+            },
+            {
+              "message": "Handle edge cases in study streak calculations"
+            },
+            {
+              "message": "Clarify error messages for study streak calculations"
+            },
+            {
+              "message": "Extend study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Clarify error messages for study streak calculations"
+            },
+            {
+              "message": "Extend study streak calculations"
+            },
+            {
+              "message": "Refactor study streak calculations"
+            },
+            {
+              "message": "Add coverage for study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Extend study streak calculations"
+            },
+            {
+              "message": "Refactor study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "commits": [
+            {
+              "message": "Clarify error messages for study streak calculations"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-17",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-18",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-19",
+          "count": 7,
+          "commits": [
+            {
+              "message": "Add regression tests for shared study room membership"
+            },
+            {
+              "message": "Verify release behavior for shared study room membership"
+            },
+            {
+              "message": "Trace failures in shared study room membership"
+            },
+            {
+              "message": "Fix a regression in shared study room membership"
+            },
+            {
+              "message": "Add regression tests for note search filters"
+            },
+            {
+              "message": "Verify release behavior for note search filters"
+            },
+            {
+              "message": "Trace failures in note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for shared study room membership"
+            },
+            {
+              "message": "Handle edge cases in shared study room membership"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-21",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Refactor shared study room membership"
+            },
+            {
+              "message": "Add coverage for shared study room membership"
+            },
+            {
+              "message": "Handle edge cases in shared study room membership"
+            },
+            {
+              "message": "Clarify error messages for shared study room membership"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-22",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Refactor shared study room membership"
+            },
+            {
+              "message": "Add coverage for shared study room membership"
+            },
+            {
+              "message": "Handle edge cases in shared study room membership"
+            },
+            {
+              "message": "Clarify error messages for shared study room membership"
+            },
+            {
+              "message": "Extend shared study room membership"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-23",
+          "count": 5,
+          "commits": [
+            {
+              "message": "Add coverage for note search filters"
+            },
+            {
+              "message": "Handle edge cases in note search filters"
+            },
+            {
+              "message": "Clarify error messages for note search filters"
+            },
+            {
+              "message": "Extend note search filters"
+            },
+            {
+              "message": "Refactor note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-24",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-25",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-26",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Add coverage for note search filters"
+            },
+            {
+              "message": "Handle edge cases in note search filters"
+            },
+            {
+              "message": "Clarify error messages for note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-27",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Refactor note search filters"
+            },
+            {
+              "message": "Add coverage for note search filters"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-28",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Add coverage for weekly study goals"
+            },
+            {
+              "message": "Handle edge cases in weekly study goals"
+            },
+            {
+              "message": "Clarify error messages for weekly study goals"
+            },
+            {
+              "message": "Extend weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-10-30",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Clarify error messages for weekly study goals"
+            },
+            {
+              "message": "Extend weekly study goals"
+            },
+            {
+              "message": "Refactor weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-31",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Add coverage for weekly study goals"
+            },
+            {
+              "message": "Handle edge cases in weekly study goals"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-01",
+          "count": 0,
+          "commits": []
+        },
+        {
+          "date": "2026-11-02",
+          "count": 2,
+          "commits": [
+            {
+              "message": "Clarify error messages for completed task archiving"
+            },
+            {
+              "message": "Extend completed task archiving"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "count": 4,
+          "commits": [
+            {
+              "message": "Extend completed task archiving"
+            },
+            {
+              "message": "Refactor completed task archiving"
+            },
+            {
+              "message": "Add coverage for completed task archiving"
+            },
+            {
+              "message": "Handle edge cases in completed task archiving"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "count": 3,
+          "commits": [
+            {
+              "message": "Refactor completed task archiving"
+            },
+            {
+              "message": "Add coverage for completed task archiving"
+            },
+            {
+              "message": "Handle edge cases in completed task archiving"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
