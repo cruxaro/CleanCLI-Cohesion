@@ -1,3 +1,3 @@
 # DevPulse
 
-Lightweight CLI utility for modeling and visualizing Git activity cadence and multi-project timelines.
+Lightweight CLI utility for Git activity and commit cadence analysis.
